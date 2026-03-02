@@ -6,7 +6,7 @@
 1. Open terminal.
 2. Run:
    ```bash
-   cd /Users/vivekhanumanthu/Desktop/metro_big_data/project
+   cd /Users/dheerajraguthu/Desktop/metro_big_data/project
    python3 scripts/run_pipeline.py --data-path 'data/raw/MetroPT3(AirCompressor).csv' --run-scalability
    ```
 3. Confirm CSVs exist in `data/tableau_exports/`.
